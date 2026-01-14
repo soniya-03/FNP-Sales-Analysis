@@ -24,8 +24,7 @@ Analyzed 1,000+ orders for a gifting e-commerce brand to optimize seasonal deman
 Excel (PivotTables, Slicers, Conditional Formatting, Advanced Charts)
 
 ## Files
-- `dashboard/FNP_Sales_Dashboard.xlsx` – Interactive Excel dashboard
-- `images/dashboard_screenshot.png` – Dashboard preview
+dashborad- https://github.com/soniya-03/FNP-Sales-Analysis/blob/main/Screenshot%202026-01-14%20133812.png
 
 ## Business Recommendations
 - Inventory buffer for festive peaks
